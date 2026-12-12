@@ -1,0 +1,88 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: sans-serif;
+}
+
+body {
+    background: #20242b;
+    color: white;
+    padding: 20px;
+}
+
+.task-widget {
+    width: 100%;
+}
+
+h2 {
+    font-size: 22px;
+    margin-bottom: 20px;
+    color: #ffffff;
+}
+
+ul {
+    list-style: none;
+}
+
+ul li {
+    padding: 12px 10px;
+    margin-bottom: 10px;
+    background: #303640;
+    border-radius: 8px;
+    font-size: 15px;
+}
+
+ul li.checked {
+    color: #999;
+    text-decoration: line-through;
+}
+
+
+/* Modern task appearance */
+
+body {
+    font-family: "Segoe UI", Arial, sans-serif;
+    -webkit-font-smoothing: antialiased;
+}
+
+h2 {
+    font-family: "Segoe UI", Arial, sans-serif;
+    font-weight: 650;
+    letter-spacing: -0.5px;
+}
+
+ul li {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    font-family: "Segoe UI", Arial, sans-serif;
+    font-size: 14px;
+    font-weight: 400;
+    letter-spacing: 0.2px;
+}
+
+ul li span {
+    flex: 1;
+    line-height: 1.5;
+}
+
+ul li input[type="checkbox"] {
+    width: 17px;
+    height: 17px;
+    accent-color: #6c8cff;
+    cursor: pointer;
+}
+
+ul li button {
+    border: none;
+    background: transparent;
+    color: #9299a5;
+    font-size: 21px;
+    padding: 0 5px;
+}
+
+ul li button:hover {
+    color: #ff5945;
+}
